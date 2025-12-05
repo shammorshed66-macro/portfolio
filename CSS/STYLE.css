@@ -1,0 +1,171 @@
+:root{
+    --primary-color:#E1E8ED;
+    --secondary-color:#66757F;
+    --Tertiary-color:#154c54;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+    color:var(--Tertiary-color);
+
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:var(--secondary-color);
+    padding: 20px;
+}
+
+.form-box{
+    width: 340px;
+    background:var(--primary-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.1);
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.field{
+    margin-bottom: 15px;
+}
+
+label{
+    font-weight:bold;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+input{
+    margin:5px;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--Tertiary-color);
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    background-color:var(--primary-color);
+}
+
+input:focus{
+    border-color: #3bb1cb;
+}
+
+.input:hover{
+    border-color:#3bb1cb;
+}
+
+.btn, .lang-btn{
+    width: 100%;
+    padding: 11px;
+    background: var(--Tertiary-color);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover, .lang-btn:hover{
+    background:#3bb1cb;
+}
+
+.msg{
+    display: none;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.success{
+    color: green;
+}
+
+.error-field{
+    border-color: red !important;
+}
+
+.valid{
+    border-color: green !important;
+}
+
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+html[dir="rtl"] .input-wrapper {
+    flex-direction: row-reverse;
+}
+
+html[dir="ltr"] .input-wrapper {
+    flex-direction: row;
+}
+
+.toggle-btn {
+    background: transparent;
+    border: none;
+    color: var(--Tertiary-color);
+    cursor: pointer;
+    font-size: 14px;
+    padding: 6px;
+}
+
+@media (max-width: 480px) {
+    .form-box {
+        width: 90%;      /* يصير ياخد عرض مناسب للموبايل */
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    input {
+        padding: 9px;
+        font-size: 15px;
+    }
+
+    .btn, .lang-btn {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .input-wrapper {
+        gap: 5px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .form-box {
+        width: 95%;
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    input {
+        padding: 8px;
+        font-size: 14px;
+    }
+}
+
+
+
+
